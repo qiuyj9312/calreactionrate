@@ -1,0 +1,147 @@
+{    "Channels": {      
+      "1": {
+        "DetID": 1,
+        "SampleType": "235U",
+        "SampleNumber": 2,
+        "Mass": {
+          "value":5.707, 
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 235,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "2": {
+        "DetID": 2,
+        "SampleType": "235U",
+        "SampleNumber": 3,
+        "Mass": {
+          "value": 5.633,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 235,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "3": {
+        "DetID": 3,
+        "SampleType": "235U",
+        "SampleNumber": 4,
+        "Mass": {
+          "value": 6.331,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 235,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "4": {
+        "DetID": 4,
+        "SampleType": "235U",
+        "SampleNumber": 5,
+        "Mass": {
+          "value": 6.319,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 235,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "5": {
+        "DetID": 5,
+        "SampleType": "238U",
+        "SampleNumber": 1,
+        "Mass": {
+          "value": 4.991,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 238,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "6": {
+        "DetID": 6,
+        "SampleType": "238U",
+        "SampleNumber": 2,
+        "Mass": {
+          "value": 4.987,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 238,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "7": {
+        "DetID": 7,
+        "SampleType": "238U",
+        "SampleNumber": 3,
+        "Mass": {
+          "value": 4.724,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 238,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      },
+      "8": {
+        "DetID": 8,
+        "SampleType": "238U",
+        "SampleNumber": 4,
+        "Mass": {
+          "value": 4.998,
+          "unit": "mg"
+        },
+        "Radius": {
+          "value": 24.9,
+          "unit": "mm"
+        },
+        "A": {
+          "value": 238,
+          "unit": ""
+        },
+        "DetEff": 0.9744
+      }
+    }
+  }
