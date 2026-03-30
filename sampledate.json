@@ -1,4 +1,6 @@
-{    "Channels": {      
+{   
+"BeamRadius":{"value": 10, "unit": "mm"},   
+"Channels": {      
       "1": {
         "DetID": 1,
         "SampleType": "235U",
